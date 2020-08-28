@@ -1,4 +1,6 @@
-This assignment covers installing WebStorm, installing Github Desktop, and learning how to use Github and Github Desktop. The following steps were taken:
+# This assignment covers installing WebStorm, installing Github Desktop, and learning how to use Github and Github Desktop. 
+
+## The following steps were taken:
 
 First and foremost, we installed WebStorm and Github Desktop (shown in the upper left corner and center of the screenshot).
 ![](https://raw.githubusercontent.com/sanderyang/sy-CS4900002/master/Documentation/Install%20Web%20Storm%201.png)
@@ -20,4 +22,4 @@ Following that, we continued to learned and use the functionalities of our remot
 ![](https://github.com/sanderyang/sy-CS4900002/blob/master/Documentation/Issue%209.png)
 
 Once all that was completed, the final task was to sync up any new changes made on our local Github to our remote Github.
-https://github.com/sanderyang/sy-CS4900002/blob/master/Documentation/Synching%2010.png
+![](https://github.com/sanderyang/sy-CS4900002/blob/master/Documentation/Synching%2010.png)
