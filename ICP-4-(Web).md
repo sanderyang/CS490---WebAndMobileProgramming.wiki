@@ -14,9 +14,9 @@ This assignment had 2 parts:
 
 
 ### Links to code:
-* Part 1 HTML: [HTML file](https://github.com/sanderyang/sy-CS4900002/blob/master/Source/ICP_3/Assignment%201/index.html)
-* Part 1 CSS: [CSS file](https://github.com/sanderyang/sy-CS4900002/blob/master/Source/ICP_3/Assignment%201/Stylesheet.css)
-* Part 1 JS: [HTML file](https://github.com/sanderyang/sy-CS4900002/blob/master/Source/ICP_3/Assignment%201/Script.js)
-* Part 2 HTML: [CSS](https://github.com/sanderyang/sy-CS4900002/blob/master/Source/ICP_3/Assignment%202/input/input.html)
-* Part 2 CSS: [CSS](https://github.com/sanderyang/sy-CS4900002/blob/master/Source/ICP_3/Assignment%202/input/input.html)
-* Part 2 JS: [CSS](https://github.com/sanderyang/sy-CS4900002/blob/master/Source/ICP_3/Assignment%202/input/input.html)
+* Part 1 HTML: [HTML file]()
+* Part 1 CSS: [CSS file]()
+* Part 1 JS: [HTML file]()
+* Part 2 HTML: [CSS]()
+* Part 2 CSS: [CSS]()
+* Part 2 JS: [CSS]()
