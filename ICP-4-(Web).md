@@ -1,7 +1,7 @@
 # Summary:
 
 This assignment had 2 parts:
-1. Write an object-oriented Javascript script to hover over images on HTML page.
+1. Write an object-oriented Javascript script to implement the correct usage of hovering over images on a HTML page.
 2. Use JQuery to access Github's API's for a github user's details (name, ID, picture, and link).
 
 ***
