@@ -9,3 +9,5 @@
 [ICP-4 (Web)](https://github.com/sanderyang/sy-CS4900002/wiki/ICP-4-(Web))
 
 [ICP-5 (Web)](https://github.com/sanderyang/sy-CS4900002/wiki/ICP-5-(Web))
+
+[ICP-6 (Web)](https://github.com/sanderyang/sy-CS4900002/wiki/ICP-6-(Web))
