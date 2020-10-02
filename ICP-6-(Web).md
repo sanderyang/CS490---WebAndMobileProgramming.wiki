@@ -13,7 +13,7 @@ In order to display the information from the API's, I used a for loop to display
 ![](https://github.com/sanderyang/sy-CS4900002/blob/master/Documentation/ICP6%20Screenshots/RecipeCode.jpg)
 ![](https://github.com/sanderyang/sy-CS4900002/blob/master/Documentation/ICP6%20Screenshots/RecipeCode.jpg)
 
-This was the final product:
+The final product is shown below. I made minor changes to all the .css files. I changed the background image, changed the font color from white to black (given the background being white), changed the color of the header buttons when you hover over it with a mouse, and changed the font-family.
 
 ![Final Site](https://github.com/sanderyang/sy-CS4900002/blob/master/Documentation/ICP6%20Screenshots/Final.jpg)
 
