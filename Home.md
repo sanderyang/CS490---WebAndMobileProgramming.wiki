@@ -14,4 +14,4 @@
 
 [ICP-7 (Web)](https://github.com/sanderyang/sy-CS4900002/wiki/ICP-7-(Web))
 
-[ICP-8 (Mobile)(https://github.com/sanderyang/sy-CS4900002/wiki/ICP-8-(Mobile))
+[ICP-8 (Mobile)](https://github.com/sanderyang/sy-CS4900002/wiki/ICP-8-(Mobile))
