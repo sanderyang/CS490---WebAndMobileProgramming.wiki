@@ -10,7 +10,7 @@ The logic of the **MainActivity **_(which is actually my login screen)_ is that 
 If, however, the user did not enter in the correct username and password, an alert box would display saying "Invalid credentials." I created a function for the alert box:
 ![Alertbox](https://github.com/sanderyang/sy-CS4900002/blob/master/Documentation/ICP8%20Screenshots/HomeActivityJavaAlert.jpg)
 
-In the instance where the user was able to login successfully, they would be redirected to the **HomeActivity** screen. A simple text box, image, and **Logout** button was added to this layout. If the user clicked on the Logout button, they would be redirected to the **MainActivity** and the **HomeActivity **would be finished.
+In the instance where the user was able to login successfully, they would be redirected to the **HomeActivity** screen. A simple text box, image, and logout button was added to this layout. If the user clicked on the **Logout** button, they would be redirected to the **MainActivity** and the **HomeActivity** would be finished.
 ![HomeActivity](https://github.com/sanderyang/sy-CS4900002/blob/master/Documentation/ICP8%20Screenshots/HomeActivityJava.jpg)
 
 This was the final product displayed in my emulator:
