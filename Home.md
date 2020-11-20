@@ -21,3 +21,5 @@
 [ICP-10 (Mobile)](https://github.com/sanderyang/CS490---WebAndMobileProgramming/wiki/ICP-10-(Mobile))
 
 [ICP-11 (Mobile)](https://github.com/sanderyang/CS490---WebAndMobileProgramming/wiki/ICP-11-(Mobile))
+
+[ICP-12 (Mobile)](https://github.com/sanderyang/CS490---WebAndMobileProgramming/wiki/ICP-12-(Mobile))
