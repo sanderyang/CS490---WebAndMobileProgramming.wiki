@@ -28,4 +28,4 @@ This was the final product displayed in my emulator:
 ### Links to code:
 * MainActivity: [MainActivity.java](https://github.com/sanderyang/CS490---WebAndMobileProgramming/blob/master/Source/ICP_14/Mobile_Lesson7/Notification/app/src/main/java/com/example/notification/MainActivity.java)
 * activity_main.xml [Activity_Main.xml](https://github.com/sanderyang/CS490---WebAndMobileProgramming/blob/master/Source/ICP_14/Mobile_Lesson7/Notification/app/src/main/res/layout/activity_main.xml)
-* APK File: [APK file](https://github.com/sanderyang/CS490---WebAndMobileProgramming/blob/master/Source/ICP_14/Mobile_Lesson7/Notification/NotificationCalendarICP14.jks)
+* APK File: [APK file](https://github.com/sanderyang/CS490---WebAndMobileProgramming/blob/master/Source/ICP_14/Mobile_Lesson7/Notification/app/release/app-release.apk)
