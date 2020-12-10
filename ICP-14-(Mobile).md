@@ -8,7 +8,7 @@ Following that, I added a few variables to set and keep track of the date select
 
 ![Button Logic](https://github.com/sanderyang/CS490---WebAndMobileProgramming/blob/master/Documentation/ICP14%20Screenshots/ButtonLogic.png)
 
-![Add to Calendar Logic](https://github.com/sanderyang/CS490---WebAndMobileProgramming/blob/master/Documentation/ICP14%20Screenshots/AddToCalendar.png)
+![Add to Calendar Logic](https://github.com/sanderyang/CS490---WebAndMobileProgramming/blob/master/Documentation/ICP14%20Screenshots/CalCoded.png)
 
 Once the mobile app was completed and tested, I exported the application as an APK file. To do so, I followed the steps laid out in the lecture:
 Build -> Generate Signed APK ->  Created Key path/password -> Finish.
